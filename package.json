@@ -1,0 +1,24 @@
+{
+  "name": "vaultfill-agent",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "tsx --test test/vaultfill.test.ts",
+    "demo": "tsx src/cli.ts",
+    "start": "tsx src/cli.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.46.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
