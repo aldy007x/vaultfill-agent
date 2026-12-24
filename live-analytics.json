@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-12-08T07:49:07.664Z",
+  "totalCredits": 1191.5366759999993,
+  "uniqueDids": 2,
+  "creditsByDid": {
+    "did:t3n:44de4308feaeb629ce8cc85f1577dad05cf660c8": 1191.5366759999993,
+    "did:t3n:9dfedecb1d8ebb0f734728f46cf4164769a81b0c": 0
+  },
+  "actionsByType": {
+    "tenant.me": 2,
+    "maps.getStatus": 2,
+    "maps.create": 1,
+    "maps.entrySet": 13,
+    "maps.entryGet": 2,
+    "contract.check": 1,
+    "contract.store": 1
+  },
+  "entries": 22
+}
